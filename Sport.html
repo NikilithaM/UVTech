@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Sport registration-form - UVTech</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/UVTech_1-removebg-preview.png" rel="icon">
+  <link href="assets/img/UVTech_1-removebg-preview.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+</head>
+
+<body class="event-details-page">
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+        <img src="assets/img/UVTech_1-removebg-preview.png" alt="" style="width: 50px; height: auto;"> 
+        <h1 class="sitename" >UVTech</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+           <li class="dropdown"><a href="#"><span>About</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+              <ul>
+                <li><a href="AcademicSupport.html">Academics</a></li>
+                <li><a href="students-life.html">Students Life</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="events.html">Events</a></li>
+              </ul>
+          <li class="dropdown"><a href="#"><span>More Pages</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="privacy.html">Privacy</a></li>
+              <li><a href="terms-of-service.html">Terms of Service</a></li>
+              <li><a href="404.html">Error 404</a></li>
+            </ul>
+          </li>          
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Page Title -->
+    <div class="page-title dark-background" style="background-image: url(assets/img/education/WSU\ rugby.jpg);">
+      <div class="container position-relative">
+        <h1>Rugby Trials Registration</h1>
+        <p>Register now to join the UVTech Rugby Team! Show your skills and passion for the game.</p>
+        <nav class="breadcrumbs">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li class="current">Rugby Trials</li>
+          </ol>
+        </nav>
+      </div>
+    </div><!-- End Page Title -->
+
+    <section class="event-details">
+      <div class="container">
+        <h2>Rugby Trials 2025</h2>
+        <p><strong>Date:</strong> October 13, 2025</p>
+        <p><strong>Location:</strong> WSU Potsdam Playground</p>
+        <blockquote class="blockquote text-primary my-4">
+          <i class="bi bi-info-circle"></i>
+          <span>Note: The food stall will be open during lunch (12:30 PM - 2:00 PM) for all registered players.</span>
+        </blockquote>
+        <p>Fill in the form below to secure your spot at the rugby trials. All positions are welcome!</p>
+        <!-- Registration Form -->
+        <form id="registerForm" class="p-4 rounded shadow bg-light" style="max-width:600px;margin:auto;">
+          <div class="row mb-3">
+            <div class="col-md-6">
+              <label class="form-label" for="regFirstName">First Name</label>
+              <input class="form-control" id="regFirstName" type="text" required>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" for="regLastName">Last Name</label>
+              <input class="form-control" id="regLastName" type="text" required>
+            </div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label" for="regStudentId">Student ID</label>
+            <input class="form-control" id="regStudentId" type="text" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label" for="regEmail">Email</label>
+            <input class="form-control" id="regEmail" type="email" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label" for="regPhone">Phone Number</label>
+            <input class="form-control" id="regPhone" type="tel" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label" for="regAddress">Residential Address</label>
+            <input class="form-control" id="regAddress" type="text" placeholder="e.g., University Commons, Maple Hall" required>
+          </div>
+          <div class="row mb-3">
+            <div class="col-md-6">
+              <label class="form-label" for="regBlock">Block/Building</label>
+              <select class="form-select" id="regBlock" required>
+                <option value="">Select block</option>
+                <option value="Block A">Block A</option>
+                <option value="Block B">Block B</option>
+                <option value="Block C">Block C</option>
+                <option value="East Wing">East Wing</option>
+                <option value="West Wing">West Wing</option>
+              </select>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" for="regRoom">Room Number</label>
+              <input class="form-control" id="regRoom" type="text" placeholder="e.g., 204" required>
+            </div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label" for="regEmergencyContact">Emergency Contact Name</label>
+            <input class="form-control" id="regEmergencyContact" type="text" placeholder="e.g., Jane Doe (Mother)" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label" for="regEmergencyPhone">Emergency Contact Phone</label>
+            <input class="form-control" id="regEmergencyPhone" type="tel" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label" for="regRugbyPosition">Rugby Position</label>
+            <input class="form-control" id="regRugbyPosition" type="text" placeholder="e.g., Fly-half, Prop, Fullback" required>
+          </div>
+          <div class="mb-3 form-check">
+            <input class="form-check-input" type="checkbox" id="regTerms" required>
+            <label class="form-check-label" for="regTerms">
+              I agree to the <a href="terms-of-service.html" target="_blank">Terms of Service</a>
+            </label>
+          </div>
+          <button type="submit" class="btn btn-primary w-100">
+            Register
+          </button>
+        </form>
+        <div id="registerSuccess" class="alert alert-success mt-3 text-center" style="display:none;">
+          Registration successful! A confirmation email has been sent.
+        </div>
+      </div>
+    </section>
+
+  </main><!-- End #main -->
+
+  <footer id="footer" class="footer">
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-4 col-md-6 footer-about">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <span class="sitename">Walter Sisulu University</span>
+          </a>
+          <div class="footer-contact pt-3">
+            <p>Contact numbers:</p>
+            <p class="mt-3"><strong>Mthatha:</strong> <span>047 502 2100</span></p>
+            <p class="mt-3"><strong>Butterworth:</strong> <span>047 401 6000</span></p>
+            <p class="mt-3"><strong>Komani:</strong> <span>045 857 0077</span></p>
+            <p class="mt-3"><strong>Buffalo City:</strong> <span>043 702 9200</span></p>
+            <p><strong>Email:</strong> <span>enquiries@wsu.ac.za</span></p>
+          </div>
+          <div class="social-links d-flex mt-4">
+            <a href="https://x.com/WalterSisuluUni"><i class="bi bi-twitter-x"></i></a>
+            <a href="https://www.facebook.com/share/1BAhcPybUu/?mibextid=wwXIfr"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.instagram.com/officialwsu?igsh=MWl0OXE0cnc3bnpzMQ=="><i class="bi bi-instagram"></i></a>
+            <a href="https://www.linkedin.com/school/wsu-walter-sisulu-university/"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="terms-of-service.html">Terms of service</a></li>
+            <li><a href="privacy.html">Privacy policy</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Our Campuses</h4>
+          <ul>
+            <li>Mthatha</li>
+            <li>Butterworth</li>
+            <li>Komani</li>
+            <li>Buffalo City</li>
+          </ul>
+        </div> 
+      </div>
+    </div>
+
+  </footer><!-- End Footer -->
+
+  <a href="#" class="scroll-to-top d-flex align-items-center justify-content-center active">
+    <i class="bi bi-arrow-up-short"></i>
+  </a>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+  <script>
+    // Show confirmation notification on successful registration
+    document.getElementById('registerForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      document.getElementById('registerSuccess').style.display = 'block';
+      // Optionally, reset the form
+      this.reset();
+      // Optionally, scroll to the notification
+      document.getElementById('registerSuccess').scrollIntoView({ behavior: 'smooth' });
+    });
+  </script>
+
+</body>
+
+</html>

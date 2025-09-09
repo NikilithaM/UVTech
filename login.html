@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Login</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="assets/css/auth.css">
+<script src="assets/js/protect.js"></script>
+<script>const s=JSON.parse(sessionStorage.getItem('wsuSession')||'null');if(s){location.href='index.html';}</script>
+</head><body class="auth-bg"><main class="card-auth"><h1>Login</h1>
+<form id="loginForm"><div class="mb-3"><input id="loginId" class="form-control" placeholder="Email or Student No" required></div><div class="mb-3"><input type="password" id="loginPassword" class="form-control" placeholder="Password" required></div><button class="btn btn-uv w-100" type="submit">Login</button></form>
+<div id="msg" class="mt-3"></div>
+<div class="auth-links">
+  Don’t have an account? <a href="register.html" class="link-light">Register</a></p>
+</div>
+<div class="auth-links" id="forgotLink" class="mt-2 text-center" style="display:none;"><a href="forgot-password.html" class="link-light">Forgot Password?</a></p><div id="msg" class="mt-3"></div>
+</main><script src="assets/js/auth.js"></script></body></html>

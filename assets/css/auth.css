@@ -1,0 +1,23 @@
+:root{--uv-primary:#6a4bf4;--uv-accent:#22e3a7;--uv-dark:#0c0c14;--uv-light:#fff}
+html,body{height:100%;margin:0;font-family:Segoe UI,Tahoma,sans-serif;background:var(--uv-dark)}
+.auth-bg{min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0c0c14 url('../img/UVTech.png') center/cover no-repeat fixed;position:relative}
+.auth-bg::before{content:'';position:absolute;inset:0;background:rgba(0,0,0,.5)}
+.card-auth{position:relative;z-index:1;max-width:450px;width:100%;background:rgba(255,255,255,.06);backdrop-filter:blur(10px);border-radius:16px;padding:24px;color:#fff}
+.btn-uv{background:linear-gradient(90deg,var(--uv-primary),var(--uv-accent));border:none;color:#000;font-weight:700}
+
+/* Extra styling for auth page links */
+.auth-links {
+  text-align: center;
+  margin-top: 1rem;
+}
+.auth-links a {
+  color: var(--uv-light);
+  opacity: 0.85;
+  text-decoration: none;
+  font-weight: 500;
+}
+.auth-links a:hover {
+  opacity: 1;
+  text-decoration: underline;
+  color: var(--uv-accent);
+}
